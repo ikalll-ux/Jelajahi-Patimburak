@@ -7,7 +7,7 @@
 
 // ==================== DATA KONTAK & PAKET TRIP ====================
 const CONTACTS = {
-  patimburakWa: '6282238857600'
+  patimburakWa: '6282248760382'
 };
 
 const PACKAGE_SHOWCASES = {
